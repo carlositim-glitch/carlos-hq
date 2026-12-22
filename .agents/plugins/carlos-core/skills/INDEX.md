@@ -7,3 +7,5 @@
 | `SK-01` | `fleet-doctor` | `v1.0.0` | **STABLE** | `.agents/plugins/carlos-core/skills/fleet-doctor/SKILL.md` |
 | `SK-02` | `cocolab-deploy-sync` | `v1.0.0` | **STABLE** | `.agents/plugins/carlos-core/skills/cocolab-deploy-sync/SKILL.md` |
 | `SK-03` | `uro-service-ops` | `v1.0.0` | **STABLE** | `.agents/plugins/carlos-core/skills/uro-service-ops/SKILL.md` |
+| `SK-04` | `cex-ce3x-pipeline` | `v1.0.0` | **STABLE** | `.agents/plugins/carlos-core/skills/cex-ce3x-pipeline/SKILL.md` |
+| `SK-05` | `ha-domotica-ops` | `v1.0.0` | **STABLE** | `.agents/plugins/carlos-core/skills/ha-domotica-ops/SKILL.md` |
