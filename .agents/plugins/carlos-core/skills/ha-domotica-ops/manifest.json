@@ -1,0 +1,10 @@
+{
+  "id": "SK-05",
+  "name": "ha-domotica-ops",
+  "version": "1.0.0",
+  "status": "STABLE",
+  "owner_node": "uro",
+  "locked_paths": ["SKILL.md"],
+  "test_cmd": "python C:\\Workspaces\\carlos-hq\\tests\\test_control_plane.py -v",
+  "consumers": ["multitest"]
+}
