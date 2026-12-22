@@ -1,0 +1,10 @@
+{
+  "id": "SK-02",
+  "name": "cocolab-deploy-sync",
+  "version": "1.0.0",
+  "status": "STABLE",
+  "owner_node": "simba",
+  "locked_paths": ["SKILL.md"],
+  "test_cmd": "python C:\\Workspaces\\carlos-hq\\tests\\test_control_plane.py -v",
+  "consumers": ["cocolab", "multitest"]
+}
