@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "projects": [
+    {
+      "id": "carlos-hq",
+      "repo": "carlositim-glitch/carlos-hq",
+      "local_path": "C:\\Workspaces\\carlos-hq",
+      "prod_node": "uro",
+      "status": "ACTIVE",
+      "description": "Control Plane federado, ADRs, STATE.md autogenerado y plugin maestro carlos-core"
+    },
+    {
+      "id": "multitest",
+      "repo": "carlositim-glitch/multitest",
+      "local_path": "C:\\Workspaces\\multitest",
+      "prod_node": "uro",
+      "status": "ACTIVE",
+      "description": "Ecosistema IO_v7, atalaya_casa_bot y casa_inteligente"
+    },
+    {
+      "id": "cocolab",
+      "repo": "carlositim-glitch/cocolab",
+      "local_path": "C:\\Workspaces\\cocolab",
+      "prod_node": "uro",
+      "status": "ACTIVE",
+      "description": "Plataforma CocoLab 3D (Firebase Hosting, Firestore, Cloudflare Worker)"
+    },
+    {
+      "id": "cex",
+      "repo": "carlositim-glitch/agente-certificado-energetico-subasta",
+      "local_path": "C:\\Workspaces\\cex",
+      "prod_node": "uro",
+      "status": "ACTIVE",
+      "description": "Agente Certificador Energético CE3X v2.3, Catastro y Subastas"
+    },
+    {
+      "id": "pastillero",
+      "repo": "carlositim-glitch/pastillero",
+      "local_path": "C:\\Workspaces\\pastillero",
+      "prod_node": "simbaio",
+      "status": "IN_PROGRESS",
+      "description": "Pastillero inteligente (hardware + firmware/app)"
+    }
+  ]
+}

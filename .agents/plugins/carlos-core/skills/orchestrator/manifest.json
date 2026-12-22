@@ -1,0 +1,10 @@
+{
+  "id": "SK-00",
+  "name": "orchestrator",
+  "version": "1.0.0",
+  "status": "STABLE",
+  "owner_node": "simba",
+  "locked_paths": ["SKILL.md"],
+  "test_cmd": "pytest C:\\Workspaces\\carlos-hq\\tests\\test_control_plane.py -q",
+  "consumers": ["carlos-hq", "multitest", "cocolab", "cex"]
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "nodes": [
+    {
+      "id": "uro",
+      "hostname": "URO",
+      "tailscale_ip": "100.107.237.51",
+      "os": "windows",
+      "role": "production_master",
+      "workspace_root": "C:\\Workspaces",
+      "production_root": "C:\\URO\\apps"
+    },
+    {
+      "id": "simbaio",
+      "hostname": "SimbaIo",
+      "tailscale_ip": "100.68.91.95",
+      "os": "windows",
+      "role": "gpu_dev",
+      "workspace_root": "C:\\Workspaces"
+    },
+    {
+      "id": "simba",
+      "hostname": "DESKTOP-4780UM1",
+      "tailscale_ip": "100.89.117.109",
+      "os": "windows",
+      "role": "architect_dev",
+      "workspace_root": "C:\\Workspaces"
+    },
+    {
+      "id": "cecopal",
+      "hostname": "cecopal",
+      "tailscale_ip": "100.83.51.13",
+      "os": "windows",
+      "role": "secondary_dev",
+      "workspace_root": "C:\\Workspaces"
+    }
+  ]
+}
