@@ -5,3 +5,5 @@
 | :--- | :--- | :--- | :--- | :--- |
 | `SK-00` | `orchestrator` | `v1.0.0` | **STABLE** | `.agents/plugins/carlos-core/skills/orchestrator/SKILL.md` |
 | `SK-01` | `fleet-doctor` | `v1.0.0` | **STABLE** | `.agents/plugins/carlos-core/skills/fleet-doctor/SKILL.md` |
+| `SK-02` | `cocolab-deploy-sync` | `v1.0.0` | **STABLE** | `.agents/plugins/carlos-core/skills/cocolab-deploy-sync/SKILL.md` |
+| `SK-03` | `uro-service-ops` | `v1.0.0` | **STABLE** | `.agents/plugins/carlos-core/skills/uro-service-ops/SKILL.md` |
